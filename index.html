@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Rebobinado 2026 · Tomás Orella</title>
+  <meta name="description" content="Mi 2026 como dev en 9 pantallas: 249 commits, clientes reales, apps propias y lo que viene en 2027.">
+  <meta name="theme-color" content="#0b0b2b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rebobinado 2026 · Tomás Orella">
+  <meta property="og:description" content="249 commits, 2 clientes reales y 3 apps propias. Mi año como dev, rebobinado.">
+  <meta property="og:image" content="og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0b2b'/%3E%3Cpath d='M32 18v28L12 32zM54 18v28L34 32z' fill='%23ff5a36'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800;900&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="stage">
+    <section class="story" id="story" aria-roledescription="historia" aria-label="Rebobinado 2026">
+      <div class="progress" id="progress" aria-hidden="true"></div>
+      <div class="hud" aria-hidden="true">
+        <span class="hud__rew">◀◀ REW</span>
+        <span class="hud__tc" id="timecode">00:00:00</span>
+      </div>
+      <button class="pause" id="pause" type="button" aria-label="Pausar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M7 5h3v14H7zM14 5h3v14h-3z"/><path class="i-play" d="M8 5v14l11-7z"/></svg>
+      </button>
+      <div class="slides" id="slides" aria-live="polite"></div>
+      <div class="scan" aria-hidden="true"></div>
+    </section>
+    <p class="hint" aria-hidden="true">Tocá a la derecha para avanzar · a la izquierda para volver · mantené para pausar</p>
+  </main>
+  <noscript><p class="noscript">Rebobinado 2026 necesita JavaScript para reproducirse.</p></noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
