@@ -1,8 +1,8 @@
 import { YEAR, MONTHS, bestMonthIndex } from './data.js';
 
-const DURATION = 7000; // ms por pantalla
-const HOLD_MS = 220; // más que esto = mantener para pausar, no tocar
 const params = new URLSearchParams(location.search);
+const DURATION = Math.min(Math.max(Number(params.get('d')) || 7000, 2000), 15000); // ms por pantalla (?d= para videos)
+const HOLD_MS = 220; // más que esto = mantener para pausar, no tocar
 const STATIC = params.has('static'); // ?static → sin avance automático (capturas)
 
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
