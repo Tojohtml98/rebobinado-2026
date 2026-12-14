@@ -2,3 +2,8 @@ node_modules/
 .vercel/
 .DS_Store
 .vercel
+
+# Variables de entorno: nunca al repo (los ejemplos sí)
+.env
+.env.*
+!.env.example
