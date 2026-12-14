@@ -1,5 +1,7 @@
 # Rebobinado 2026
 
+**En vivo:** https://rebobinado-2026.vercel.app
+
 Mi año como dev en 9 pantallas tipo stories: commits, ritmo, clientes reales, apps propias y stack.
 
 - **Stack:** HTML + CSS + JavaScript vanilla (módulos ES). Cero dependencias, cero build.
