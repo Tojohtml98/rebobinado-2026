@@ -108,7 +108,7 @@ const SLIDES = [
     html: `
       <p class="kicker" data-a>Detrás de escena</p>
       <div class="stats">
-        <div class="stat" data-a style="--d:120"><span class="stat__big" data-count="${YEAR.notes}">${YEAR.notes}</span><span class="stat__txt"><b>notas guardadas</b>En mi segundo cerebro. Nada se pierde.</span></div>
+        <div class="stat" data-a style="--d:120"><span class="stat__big" data-count="${YEAR.notes}">${YEAR.notes}</span><span class="stat__txt"><b>guardados en mi segundo cerebro</b>Cada avance quedó anotado. Nada se pierde.</span></div>
         <div class="stat" data-a style="--d:300"><span class="stat__big" data-count="${YEAR.videos}">${YEAR.videos}</span><span class="stat__txt"><b>videos editados</b>Mostrando proyectos en @tomasorelladev.</span></div>
         <div class="stat" data-a style="--d:480"><span class="stat__big">${YEAR.quality.lighthouse}</span><span class="stat__txt"><b>en Lighthouse</b>Rendimiento, accesibilidad, SEO y buenas prácticas de mi ${YEAR.quality.site}.</span></div>
       </div>`,
